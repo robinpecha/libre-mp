@@ -1,0 +1,174 @@
+# LibreMP test 3, Epson EB-536Wi (fw v1.22), branch fix/epson-any-projector-linux @ 8ccf67c, Ubuntu 22.04 X11 (Xvfb 1024x768)
+# Excerpt of the full log: network snapshot removed, long hex dumps cut to 120 chars, steady-state frame/keep-alive lines thinned.
+2026-12-14T17:32:57.657Z [main] [log] LibreMP cli 0.1.0, log file ~/.local/state/libremp/logs/libremp-20261214T173257Z-cli-1555449.log
+2026-12-14T17:32:57.657Z [main] [log] os=linux arch=x86_64 family=unix pid=1555449
+2026-12-14T17:32:57.657Z [main] [log] exe=Some("~/libremp-test/fix-src/target/release/epson-streamer") cwd=Some("~/libremp-test/test3")
+2026-12-14T17:32:57.657Z [main] [log] args=["~/libremp-test/fix-src/target/release/epson-streamer", "--skip-wifi", "--projector-ip", "10.10.10.224"]
+2026-12-14T17:32:57.657Z [main] [log] env XDG_SESSION_TYPE=Some("x11")
+2026-12-14T17:32:57.657Z [main] [log] env XDG_CURRENT_DESKTOP=None
+2026-12-14T17:32:57.657Z [main] [log] env DESKTOP_SESSION=None
+2026-12-14T17:32:57.657Z [main] [log] env WAYLAND_DISPLAY=None
+2026-12-14T17:32:57.657Z [main] [log] env DISPLAY=Some(":99")
+2026-12-14T17:32:57.657Z [main] [log] env LANG=Some("en_US.UTF-8")
+2026-12-14T17:32:57.657Z [main] [log] env LIBREMP_FULL_FRAMES=None
+2026-12-14T17:32:57.657Z [main] [log] env WEBKIT_DISABLE_DMABUF_RENDERER=None
+2026-12-14T17:32:57.657Z [main] [log] distro=Some("Ubuntu 22.04.5 LTS")
+2026-12-14T17:32:57.659Z [main] [sys] uname -a: `uname -a` -> exit status: 0 in 1 ms
+2026-12-14T17:32:57.659Z [main] Linux serverr 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 x86_64 x86_64 GNU/Linux
+2026-12-14T17:32:57.659Z [main] === Epson EasyMP Rust Streamer ===
+2026-12-14T17:32:57.659Z [main] [*] CLI mode: skip-wifi, ssid=
+2026-12-14T17:32:57.659Z [main] [*] Capture: LinuxX11 session detected
+2026-12-14T17:32:57.659Z [main] [+] Capture backend: scrap (X11 XShm / CoreGraphics)
+2026-12-14T17:32:57.659Z [main] [cast] start: ssid "", password 0 chars (redacted), projector ip Some(10.10.10.224), keyword none, give up after None, full frames false, grabber scrap (X11 XShm / CoreGraphics)
+2026-12-14T17:32:57.659Z [main] [catch] listening for projector call-backs: tcp Some(3620) (a firewall can still block them)
+2026-12-14T17:32:57.659Z [main] [cast] connect attempt 1
+[... network snapshot removed ...]
+2026-12-14T17:32:57.795Z [main] [*] 1. Looking for the projector on port 3620: [10.10.10.224, 10.10.10.1, 192.168.88.1]
+2026-12-14T17:32:57.795Z [main] [net] address given: Some(10.10.10.224), default gateways: [10.10.10.1]
+2026-12-14T17:32:57.920Z [main] [net] tcp 10.10.10.224:3620 connected in 124 ms, local Some(10.10.10.20:38760)
+2026-12-14T17:32:57.920Z [main] [*] Local IP: 10.10.10.20, Projector: 10.10.10.224
+2026-12-14T17:32:57.920Z [main] [eemp] -> 0x0002 search request, 68 bytes: 45454d50303130300a0a0a140200000030000000007f0000b0f8ef531400000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:57.936Z [main] [eemp] <- 94 bytes: 45454d50303130300a0a0a14030000004a00000001000000727235333600000000000000000000000000000000000000000000000000000001000900…
+2026-12-14T17:32:57.943Z [main] [eemp] <- 238 bytes: 45454d50303130300a0a0a1415000000da00000064eb8cb7fb25000000000000000000000000000000000000000000bc000001040900000002065042…
+2026-12-14T17:32:57.943Z [main] [+]    Registration reply: 332 bytes
+2026-12-14T17:32:57.943Z [main] [eemp] <- 0x0003 projector info, payload 74 bytes
+2026-12-14T17:32:57.943Z [main] [eemp] <- 0x0015 capabilities, payload 218 bytes
+2026-12-14T17:32:57.943Z [main] [+]    Registration reply bytes: 45454d50303130300a0a0a14030000004a00000001000000727235333600000000000000000000000000000000000000000000000000000001000900…
+2026-12-14T17:32:57.943Z [main] [eemp] <- 0x0003 projector info, payload 74 bytes
+2026-12-14T17:32:57.943Z [main] [eemp] <- 0x0015 capabilities, payload 218 bytes
+2026-12-14T17:32:57.943Z [main] [+]    0x0003 projector info payload 74 bytes: 01000000727235333600000000000000000000000000000000000000000000000000000001000900000101000000000064eb8cb7fb25000000000000…
+2026-12-14T17:32:57.943Z [main] [+]    projector info bytes 36..48: 010009000001010000000000
+2026-12-14T17:32:57.943Z [main] [+]    0x0015 capabilities payload 218 bytes: 64eb8cb7fb25000000000000000000000000000000000000000000bc0000010409000000020650423030000003060005200300000406020000052003…
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 1, 4 bytes: 09000000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 2, 6 bytes: 504230300000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 3, 6 bytes: 000520030000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 4, 6 bytes: 020000052003
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 5, 88 bytes: 07090800000010001000200020009002a00100000000070b0800000008000800100010009002a00100000000070d0800000008000800100010009002…
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 7, 10 bytes: 0100010c000000000000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 8, 8 bytes: 9f03001500000000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 10, 10 bytes: 03010132040100000000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 11, 1 bytes: 00
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 12, 13 bytes: 6b000000ff7fff7f0000000000
+2026-12-14T17:32:57.943Z [main] [+]      capability record type 13, 10 bytes: 0104401f000000000000
+2026-12-14T17:32:57.943Z [main] [+]    Parsed: name Some("rr536"), mac Some("64eb8cb7fb25")
+2026-12-14T17:32:57.943Z [main] [+]    Projector: 'rr536' MAC 64eb8cb7fb25
+2026-12-14T17:32:57.943Z [main] [*]    Wi-Fi password given: 0 chars, is a 12-hex MAC: false, same as projector MAC: false
+2026-12-14T17:32:57.943Z [main] [+]    Capabilities: frame Some((1280, 800)), max tile Some((656, 416)), two-way keep-alive true, encryption des=true aes=true aes-ctr=false (LibreMP sends plain), shows keyword false
+2026-12-14T17:32:57.943Z [main] [+]    Audio record (7): [(1, 12)]; audio sent as AudioFormat { rate: 22050, bits: 8, channels: 1, rawex: false } (login code 0x0c); connect flags 0x03
+2026-12-14T17:32:57.943Z [main] [+]    Multi-PC record (10): Some(MultiPc { flags: 3, max_version: 1, min_version: 1, max_users: 50, max_displays: 4 }); login sends mpp version 1
+2026-12-14T17:32:57.943Z [main] [!]    Projector reports another frame size; LibreMP still sends 1024x768, the only size tested on hardware.
+2026-12-14T17:32:57.943Z [main] [+]    Function flags 9f03001500000000: [("InterruptConnection", true), ("DynamicResolutionChange", true), ("PauseAndResume", true), ("RetryConnection", true), ("RectWithHeader", true), ("RectWithoutHeader", false), ("RequiredSeparatedUpdateRectCommand", false), ("UniDirectionalTCPConnect", true), ("DES", true), ("AES", true), ("AES-EP-CTR", false), ("StretchJPEG", false), ("ExProtocol", false), ("SPRemote", false), ("WhiteboardSharing", false), ("WebRemote", false), ("NotSupportNP", false), ("DisplayKeyword", false), ("ConnectionIdentifier", false), ("BiDirectionalTCPKeepAlive", true), ("RectScanlined", false), ("InteractivePenPositionCorrection", true), ("ScreenType", false), ("MPPInterruptConnectionToNP", true), ("YConnectionExceptPanelSize", false), ("QRConnect", false), ("PicConAuth", false)]
+2026-12-14T17:32:58.043Z [main] [*]    Authenticating (login 0x0101, projector type Auto)...
+2026-12-14T17:32:58.049Z [main] [net] tcp 10.10.10.224:3620 connected in 5 ms, local Some(10.10.10.20:38766)
+2026-12-14T17:32:58.049Z [main] [eemp] -> login, 264 bytes: 45454d50303130300a0a0a1401010000f40000000101000000380f000000000000ffffff0000000000020f030004000320200001ff00ff00ff000008…
+2026-12-14T17:32:58.058Z [main] [eemp] <- 244 bytes: 45454d50303130300a0a0a1402010000e000000001010000020000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.058Z [main] [eemp] <- 0x0102 login reply, payload 224 bytes
+2026-12-14T17:32:58.058Z [main] [+]    Auth reply cmd=0x0102, 244 bytes
+2026-12-14T17:32:58.058Z [main] [*]    Post-auth handshake...
+2026-12-14T17:32:58.063Z [main] [eemp] <- 180 bytes: 45454d50303130300a0a0a140e010000a000000000010000010000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.064Z [main] [eemp] <- 0x010e status query, payload 160 bytes
+2026-12-14T17:32:58.064Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.064Z [main] [+]    Sent 0x0108 response
+2026-12-14T17:32:58.067Z [main] [eemp] <- 180 bytes: 45454d50303130300a0a0a140e010000a000000000010000010000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.067Z [main] [eemp] <- 0x010e status query, payload 160 bytes
+2026-12-14T17:32:58.067Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.067Z [main] [+]    Sent 0x0108 response
+2026-12-14T17:32:58.152Z [main] [eemp] <- 348 bytes: 45454d50303130300a0a0a14090100004801000000010000020000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.152Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:58.199Z [main] [eemp] <- 728 bytes: 45454d50303130300a0a0a14090100004801000000010000030000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.199Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:58.199Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:32:58.199Z [main] [eemp] <- 0x0110 ready to stream, payload 0 bytes
+2026-12-14T17:32:58.199Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.199Z [main] [+]    Sent 0x0108 response
+2026-12-14T17:32:58.199Z [main] [+]    Received 0x0110 'Ready to Stream'!
+2026-12-14T17:32:58.199Z [main] [*] 2. Opening video channels on port 3621...
+2026-12-14T17:32:58.507Z [main] [net] tcp 10.10.10.224:3621 connected in 7 ms, local Some(10.10.10.20:53952)
+2026-12-14T17:32:58.511Z [main] [net] tcp 10.10.10.224:3621 connected in 3 ms, local Some(10.10.10.20:53962)
+2026-12-14T17:32:58.511Z [main] [+]    Video and aux channels open (identifier sent: false)
+2026-12-14T17:32:58.511Z [main] [*] 3. Waiting for 0x0016 streaming signal: true
+2026-12-14T17:32:58.511Z [main] [eemp] <- 708 bytes: 45454d50303130300a0a0a14090100004801000000010000040000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.511Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:58.511Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:32:58.511Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.511Z [main] [+]    Received cmd=0x0109
+2026-12-14T17:32:58.511Z [main] [+]    Received cmd=0x010e
+2026-12-14T17:32:58.538Z [main] [eemp] <- 348 bytes: 45454d50303130300a0a0a14090100004801000000010000050000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.538Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:58.538Z [main] [+]    Received cmd=0x0109
+2026-12-14T17:32:58.543Z [main] [eemp] <- 360 bytes: 45454d50303130300a0a0a140e0100005401000000010000050000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.543Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:32:58.543Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.543Z [main] [+]    Received cmd=0x010e
+2026-12-14T17:32:58.551Z [main] [eemp] <- 348 bytes: 45454d50303130300a0a0a14090100004801000000010000060000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.551Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:58.551Z [main] [+]    Received cmd=0x0109
+2026-12-14T17:32:58.599Z [main] [eemp] <- 428 bytes: 45454d50303130300a0a0a140e0100005401000000010000060000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.599Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:32:58.599Z [main] [eemp] <- 0x0016 stream go, payload 48 bytes
+2026-12-14T17:32:58.599Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:58.599Z [main] [+]    Received cmd=0x010e
+2026-12-14T17:32:58.599Z [main] [+]    Received cmd=0x0016
+2026-12-14T17:32:58.599Z [main] [*] 4. Sending warmup buffers (AudioFormat { rate: 22050, bits: 8, channels: 1, rawex: false }, 22050 B/s, silence byte 0x80): true
+2026-12-14T17:32:59.250Z [main] [+] BINGO! Ready for video stream!
+2026-12-14T17:32:59.250Z [main] [eemp] <- 708 bytes: 45454d50303130300a0a0a14090100004801000000010000070000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:59.250Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:32:59.250Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:32:59.250Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:59.290Z [main]   Frame 1: full cap=23ms enc=4ms send=13ms (87KB)
+2026-12-14T17:32:59.292Z [main] [eemp] <- 708 bytes: 45454d50303130300a0a0a14090100004801000000010000080000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:32:59.292Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:33:00.314Z [main]   Frame 2: full cap=15ms enc=4ms send=0ms (87KB)
+2026-12-14T17:33:01.314Z [main]   Frame 3: full cap=14ms enc=2ms send=0ms (87KB)
+2026-12-14T17:33:02.314Z [main]   Frame 4: full cap=13ms enc=2ms send=0ms (87KB)
+2026-12-14T17:33:03.314Z [main]   Frame 5: full cap=6ms enc=1ms send=0ms (87KB)
+2026-12-14T17:33:13.080Z [main] [eemp] -> 0x000A keep-alive, 20 bytes: 45454d50303130300a0a0a140a00000000000000
+2026-12-14T17:33:13.164Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:33:27.781Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:33:42.783Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:33:57.776Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:34:00.007Z [main]   Frame 100: full cap=13ms enc=4ms send=1ms (86KB)
+2026-12-14T17:34:12.783Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:34:27.764Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:34:42.771Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+2026-12-14T17:34:57.764Z [main] [eemp] <- 0x000a keep-alive, payload 48 bytes
+[...]
+2026-12-14T17:35:07.574Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.574Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.574Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.574Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.574Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.574Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.574Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.615Z [main] [eemp] <- 2832 bytes: 00000000000000000000000000000000000000000000000000000000000000000000000014010000050000003800000002000000040000000a0a0a14…
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.615Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.615Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.615Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.616Z [main] [eemp] -> 0x0108 status reply, 348 bytes: 45454d50303130300a0a0a14080100004801000000010000000000000000000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.657Z [main] [cast] stream ended after 128.4 s: 167 frames, 11798 KB sent, reason: Stopped
+2026-12-14T17:35:07.657Z [main] [*] Stop requested, disconnecting...
+2026-12-14T17:35:07.657Z [main] [eemp] -> 0x0104 goodbye, 20 bytes: 45454d50303130300a0a0a140401000000000000
+2026-12-14T17:35:07.658Z [main] [eemp] <- 2124 bytes: 00000000000000000000000000000000000000000000000000000000000000000000000014010000050000003800000002000000040000000a0a0a14…
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.658Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.662Z [main] [eemp] <- 1384 bytes: 00000000000000000000000000000000000000000000000000000000000000000000000014010000050000003800000002000000040000000a0a0a14…
+2026-12-14T17:35:07.662Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.662Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.662Z [main] [eemp] <- 0x0109 status answer, payload 328 bytes
+2026-12-14T17:35:07.662Z [main] [eemp] <- 0x010e status query, payload 340 bytes
+2026-12-14T17:35:07.668Z [main] [eemp] <- 68 bytes: 45454d50303130300a0a0a14050100003000000000000000010000000100000000000000000000000000000000000000000000000000000000000000…
+2026-12-14T17:35:07.668Z [main] [eemp] <- 0x0105 goodbye reply, payload 48 bytes
+2026-12-14T17:35:07.668Z [main] [*] Goodbye reply: ["0x0109", "0x010e", "0x0109", "0x010e", "0x0109", "0x010e", "0x0109", "0x010e", "0x0109", "0x010e", "0x0105"]
+2026-12-14T17:35:07.713Z [main] [catch] stopped, 0 call(s) caught
